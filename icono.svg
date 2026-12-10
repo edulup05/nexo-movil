@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Icono de Nexo: una N trazada como constelación. Cada estrella lleva el color de un mundo. -->
+  <defs>
+    <radialGradient id="cielo" cx="45%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#1E2650"/>
+      <stop offset="0.55" stop-color="#10152C"/>
+      <stop offset="1" stop-color="#070A13"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trazo" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6E9BFF"/>
+      <stop offset="0.5" stop-color="#C3CCFF"/>
+      <stop offset="1" stop-color="#F4AE4C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#cielo)"/>
+
+  <!-- estrellas lejanas -->
+  <g fill="#DCE4FF">
+    <circle cx="190" cy="210" r="4" opacity=".55"/>
+    <circle cx="420" cy="160" r="3" opacity=".45"/>
+    <circle cx="860" cy="430" r="4" opacity=".5"/>
+    <circle cx="610" cy="870" r="3" opacity=".45"/>
+    <circle cx="170" cy="560" r="3" opacity=".4"/>
+    <circle cx="560" cy="250" r="2.5" opacity=".5"/>
+    <circle cx="455" cy="800" r="2.5" opacity=".4"/>
+    <circle cx="835" cy="760" r="3" opacity=".45"/>
+  </g>
+
+  <!-- conexiones con estrellas vecinas (como en el mapa de la app) -->
+  <g stroke="#8C93B2" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 22" opacity=".7">
+    <line x1="724" y1="284" x2="842" y2="176"/>
+    <line x1="300" y1="740" x2="196" y2="852"/>
+  </g>
+  <circle cx="842" cy="176" r="15" fill="#B79BFF"/>
+  <circle cx="196" cy="852" r="13" fill="#7BD07A"/>
+
+  <!-- la N -->
+  <polyline points="300,740 300,284 724,740 724,284" fill="none" stroke="url(#trazo)" stroke-width="76" stroke-linecap="round" stroke-linejoin="round" opacity=".14"/>
+  <polyline points="300,740 300,284 724,740 724,284" fill="none" stroke="url(#trazo)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- estrellas de la N -->
+  <g>
+    <circle cx="300" cy="284" r="120" fill="url(#halo)" opacity=".35"/>
+    <circle cx="724" cy="284" r="120" fill="url(#halo)" opacity=".35"/>
+    <circle cx="300" cy="740" r="120" fill="url(#halo)" opacity=".35"/>
+    <circle cx="724" cy="740" r="120" fill="url(#halo)" opacity=".35"/>
+    <circle cx="512" cy="512" r="100" fill="url(#halo)" opacity=".45"/>
+  </g>
+  <circle cx="300" cy="284" r="58" fill="#3FC9B7"/>
+  <circle cx="300" cy="740" r="58" fill="#6E9BFF"/>
+  <circle cx="724" cy="740" r="58" fill="#FF7B73"/>
+  <circle cx="724" cy="284" r="58" fill="#F4AE4C"/>
+  <circle cx="512" cy="512" r="46" fill="#A9B6FF"/>
+  <g fill="#FFFFFF" opacity=".85">
+    <circle cx="300" cy="284" r="18"/>
+    <circle cx="300" cy="740" r="18"/>
+    <circle cx="724" cy="740" r="18"/>
+    <circle cx="724" cy="284" r="18"/>
+    <circle cx="512" cy="512" r="15"/>
+  </g>
+</svg>
